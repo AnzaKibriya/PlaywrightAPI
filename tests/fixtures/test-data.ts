@@ -1,0 +1,1 @@
+export const TODO_ITEMS = ['Buy milk', 'Pay bills', 'Walk the dog'];

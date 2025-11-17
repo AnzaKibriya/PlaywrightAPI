@@ -1,0 +1,14 @@
+{
+  "name": "playwright-test-foundation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:ci": "npx playwright test --reporter=line,html --workers=2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
